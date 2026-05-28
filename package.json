@@ -1,0 +1,24 @@
+{
+  "name": "dzacademy",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "db:push": "cd apps/api && bun prisma db push",
+    "db:studio": "cd apps/api && bun prisma studio",
+    "db:generate": "cd apps/api && bun prisma generate"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  },
+  "packageManager": "bun@1.3.14",
+  "engines": {
+    "node": ">=20",
+    "bun": ">=1.1.0"
+  }
+}
